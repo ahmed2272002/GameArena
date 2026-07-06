@@ -1,0 +1,1902 @@
+@font-face {
+  font-family: "Chakra";
+  src: url("../fonts/ChakraPetch-Regular.ttf");
+}
+
+@font-face {
+  font-family: "DaysOne";
+  src: url("../fonts/DaysOne-Regular.ttf");
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Chakra";
+}
+
+:root {
+  --main-color: #cbfe1c;
+  --second-color: #0b0e13;
+  --third-color: #838a96;
+  --fourth-color: linear-gradient(to right, #cbfe1c, #0adf72);
+}
+
+html {
+  font-size: 16px;
+}
+
+::selection {
+  background-color: var(--main-color);
+  color: black;
+}
+
+/* navbar section */
+
+nav {
+  background-color: var(--second-color);
+  border-bottom: 1px solid;
+  z-index: 100;
+}
+
+nav .header-body {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #1e2939;
+  padding: 21px;
+}
+
+nav .logo {
+  color: var(--main-color);
+  font-size: 1.7rem;
+}
+
+nav .toggle-list i {
+  font-size: 3rem;
+}
+
+nav .collapse {
+  padding: 15px 21px 21px;
+}
+
+nav .navbar-nav {
+  border-bottom: 1px solid #1e2939;
+  padding-bottom: 10px;
+  margin-left: 10px;
+}
+
+nav .navbar-nav li:nth-child(2) a {
+  color: var(--main-color);
+}
+
+nav .navbar-nav li a {
+  text-decoration: none;
+  color: white;
+  font-size: 2rem;
+  transition: 0.3s;
+}
+
+nav .navbar-nav li a:hover {
+  color: var(--main-color);
+}
+
+nav .collapse .last-nav {
+  padding: 20px 0;
+}
+
+nav .collapse .last-nav p {
+  font-size: 2rem;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+nav .collapse .last-nav p:hover {
+  color: var(--main-color);
+}
+
+nav .collapse .last-nav button {
+  padding: 13px;
+  font-size: 2rem;
+  font-weight: 800;
+  background-color: var(--main-color);
+  border-radius: 8px;
+  border: none;
+  position: relative;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+nav .collapse .last-nav button:hover {
+  background-color: #a7cf1a;
+}
+
+nav .collapse .last-nav button::after {
+  content: "";
+  position: absolute;
+  display: block;
+  width: 25%;
+  height: 100%;
+  background: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0.151),
+    rgba(255, 255, 255, 0.315),
+    rgba(255, 255, 255, 0.151)
+  );
+  top: 0;
+  left: -25%;
+  transition: 0.4s;
+}
+
+nav .collapse .last-nav button:hover::after {
+  left: 100%;
+}
+/* hero section */
+
+#hero {
+  width: 100%;
+  padding: 180px 0;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.9)),
+    url(../images/hero-bg.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.container1 {
+  width: 93%;
+  margin: auto;
+}
+
+#hero .container1 .main-hero .row .left h1 {
+  font-size: 4rem;
+  font-family: "DaysOne";
+}
+
+#hero .container1 .main-hero .row .left h1 span {
+  font-size: 4rem;
+  font-family: "DaysOne";
+  color: var(--main-color);
+}
+
+#hero .container1 .main-hero .row .left p {
+  font-size: 1rem;
+  word-spacing: 2px;
+}
+
+#hero .container1 .main-hero .row .left .hero-btn button:first-child {
+  background-color: var(--main-color);
+  border: 2px solid var(--main-color);
+  border-radius: 8px;
+  position: relative;
+  overflow: hidden;
+  transition: 0.2s;
+}
+
+#hero .container1 .main-hero .row .left .hero-btn button:first-child:hover {
+  background-color: #a7cf1a;
+  border-color: #a7cf1a;
+}
+
+#hero .container1 .main-hero .row .left .hero-btn button:last-child {
+  background-color: transparent;
+  border: 2px solid var(--main-color);
+  border-radius: 8px;
+  color: var(--main-color);
+  position: relative;
+  overflow: hidden;
+  transition: 0.2s;
+}
+
+#hero .container1 .main-hero .row .left .hero-btn button:last-child:hover {
+  background-color: var(--main-color);
+  color: black;
+}
+
+#hero .container1 .main-hero .row .left .hero-btn button::after {
+  content: "";
+  position: absolute;
+  display: block;
+  width: 25%;
+  height: 100%;
+  background: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0.151),
+    rgba(255, 255, 255, 0.315),
+    rgba(255, 255, 255, 0.151)
+  );
+  top: 0;
+  left: -25%;
+  transition: 0.4s;
+}
+
+#hero .container1 .main-hero .row .left .hero-btn button:hover::after {
+  left: 100%;
+}
+
+#hero .container1 .main-hero .row .right {
+  width: 48%;
+}
+
+#hero .container1 .main-hero .row .right .hero-img {
+  background: linear-gradient(to right, #cbfe1c, #0ae073);
+  position: relative;
+}
+
+#hero .container1 .main-hero .row .right .hero-img img {
+  height: 384px;
+  display: block;
+}
+
+#hero .container1 .main-hero .row .right .hero-info {
+  position: absolute;
+  top: 85%;
+  left: -5%;
+  background-color: var(--second-color);
+  border: 1px solid #364153;
+  border-radius: 8px;
+}
+
+#hero .container1 .main-hero .row .right .hero-info .hero-Linfo i {
+  color: var(--main-color);
+}
+
+#hero .container1 .main-hero .row .right .hero-info .hero-Rinfo span {
+  font-size: 0.8rem;
+}
+
+/* our section */
+
+#our {
+  background-color: var(--second-color);
+  padding: 120px 0 200px;
+}
+
+#our .container1 .top-our h2 {
+  color: var(--main-color);
+  font-size: 1.3rem;
+  font-weight: bold;
+  letter-spacing: 3px;
+  position: relative;
+}
+
+#our .container1 .top-our h2::before {
+  content: "";
+  position: absolute;
+  display: block;
+  width: 60px;
+  height: 2px;
+  background: linear-gradient(
+    to right,
+    #c9fe1c14,
+    var(--main-color),
+    var(--main-color),
+    var(--main-color)
+  );
+  border-top-left-radius: 50%;
+  border-bottom-left-radius: 50%;
+  top: 50%;
+  left: calc(43% - 60px);
+}
+
+#our .container1 .top-our h2::after {
+  content: "";
+  position: absolute;
+  display: block;
+  width: 60px;
+  height: 2px;
+  background: linear-gradient(
+    to left,
+    #c9fe1c14,
+    var(--main-color),
+    var(--main-color),
+    var(--main-color)
+  );
+  border-top-right-radius: 50%;
+  border-bottom-right-radius: 50%;
+  top: 50%;
+  right: calc(43% - 60px);
+}
+
+#our .container1 .top-our p {
+  font-size: 4rem;
+  color: white;
+  font-weight: bold;
+  font-family: "DaysOne";
+}
+
+#our .container1 .bottom-our {
+  margin-top: 40px;
+}
+
+#our .bottom-our .col-4 {
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  height: 340px;
+  width: 32%;
+  border: 2px solid transparent;
+  padding: 0;
+  transition: 0.3s;
+}
+
+#our .bottom-our .col-4 img {
+  border-radius: 15px;
+  height: 100%;
+  display: block;
+  z-index: -1;
+  transition: 0.4s;
+}
+
+#our .bottom-our .col-4:hover img {
+  transform: scale(1.1);
+}
+
+#our .bottom-our .col-4:hover {
+  border: 2px solid var(--main-color);
+}
+
+#our .bottom-our .col-4 .start {
+  position: absolute;
+  top: -10%;
+  left: 20px;
+  z-index: 10;
+  transition: 0.3s;
+}
+
+#our .bottom-our .col-4:hover .start {
+  top: 15px;
+}
+
+#our .bottom-our .col-4 .start span {
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  background-color: rgba(0, 0, 0, 0.453);
+  padding: 3px 10px;
+  border-radius: 15px;
+}
+
+#our .bottom-our .col-4 .start span i {
+  color: var(--main-color);
+  margin-right: 5px;
+}
+
+#our .bottom-our .col-4 .last {
+  position: absolute;
+  bottom: -100%;
+  padding: 10px 20px;
+  z-index: 10;
+  transition: 0.3s;
+  background: linear-gradient(
+    to top,
+    var(--main-color),
+    #c9fe1c86,
+    rgba(0, 0, 0, 0.163),
+    transparent
+  );
+  height: 100%;
+  display: flex;
+  align-items: end;
+  width: 100%;
+}
+
+#our .bottom-our .col-4 .last p {
+  color: black;
+  font-size: 1.5rem;
+  font-weight: bolder;
+}
+
+#our .bottom-our .col-4:hover .last {
+  bottom: 0%;
+}
+
+#our .bottom-our .carousel .left-button,
+#our .bottom-our .carousel .right-button {
+  background-color: transparent;
+  color: #364153;
+  font-size: 2rem;
+  border: 2px solid #364153;
+  height: fit-content;
+  width: fit-content;
+  padding: 15px 13px;
+  border-radius: 50%;
+  transition: 0.2s;
+}
+
+#our .bottom-our .carousel .left-button {
+  top: 115%;
+  left: 33%;
+}
+
+#our .bottom-our .carousel .right-button {
+  top: 115%;
+  left: 40%;
+}
+
+#our .bottom-our .carousel .left-button:hover,
+#our .bottom-our .carousel .right-button:hover {
+  color: var(--main-color);
+  border-color: var(--main-color);
+}
+
+#our .bottom-our .carousel .view {
+  padding: 20px 35px;
+  font-size: 1.3rem;
+  font-weight: bolder;
+  color: var(--main-color);
+  background-color: transparent;
+  border: 2px solid var(--main-color);
+  border-radius: 8px;
+  position: absolute;
+  top: 113%;
+  left: 48%;
+  transition: 0.2s;
+}
+
+#our .bottom-our .carousel .view:hover {
+  color: black;
+  background-color: var(--main-color);
+}
+
+#our .bottom-our .carousel-inner {
+  padding: 0 10px;
+}
+
+/* what we do */
+
+#what {
+  background-color: var(--second-color);
+  padding: 120px 0 150px;
+  position: relative;
+}
+
+#what::after{
+  content: "";
+  display: block;
+  width: 75%;
+  position: absolute;
+  height: 3px;
+  top: 100%;
+  left: 13%;
+  background: linear-gradient(to right , black , var(--main-color) , black);
+  box-shadow: 0 0 4px var(--main-color) ,0 0 8px var(--main-color) , 0 0 12px var(--main-color) ;
+  z-index: 2;
+}
+
+#what .container1{
+  width: 95%;
+}
+
+#what .container1 .top-what h2 {
+  color: var(--main-color);
+  font-size: 1.7rem;
+  font-weight: bold;
+  letter-spacing: 3px;
+  position: relative;
+}
+
+#what .container1 .top-what h2::before {
+  content: "";
+  position: absolute;
+  display: block;
+  width: 30px;
+  height: 2px;
+  background: linear-gradient(
+    to right,
+    #c9fe1c14,
+    var(--main-color),
+    var(--main-color),
+    var(--main-color)
+  );
+  border-top-left-radius: 50%;
+  border-bottom-left-radius: 50%;
+  top: 50%;
+  left: 33%;
+}
+
+#what .container1 .top-what h2::after {
+  content: "";
+  position: absolute;
+  display: block;
+  width: 30px;
+  height: 2px;
+  background: linear-gradient(
+    to left,
+    #c9fe1c14,
+    var(--main-color),
+    var(--main-color),
+    var(--main-color)
+  );
+  border-top-right-radius: 50%;
+  border-bottom-right-radius: 50%;
+  top: 50%;
+  right: 33%;
+}
+
+#what .container1 .top-what p {
+  font-size: 3.1rem;
+  color: white;
+  font-weight: bold;
+  font-family: "DaysOne";
+  margin: 0;
+}
+
+#what .container1 .top-what p:last-child{
+  font-family: "Chakra";
+  font-size: 3.3rem;
+}
+
+#what .container1 .top-what p span{
+  font-size: 3rem;
+  color: var(--main-color);
+  font-weight: bold;
+  font-family: "Chakra";
+}
+
+#what .container1 .row div .col-body{
+  height: 300px;
+  background-color: #1a1a1a;
+  border: 2px solid transparent;
+  overflow: hidden;
+  position: relative;
+  transition: 0.3s;
+}
+
+#what .container1 .row .this-col .col-body:hover{
+  border: 2px solid var(--main-color);
+}
+
+#what .container1 .row .this-col .col-body::before{
+  content: "";
+  display: block;
+  width: 0px;
+  height: 0px;
+  position: absolute;
+  top: -15px;
+  left: -15px;
+  border-bottom:  12px solid transparent;
+  border-right:  12px solid transparent;
+  border-top:  12px solid var(--main-color);
+  border-left:  12px solid var(--main-color);
+  transition: 0.3s;
+}
+
+#what .container1 .row .this-col .col-body::after{
+  content: "";
+  display: block;
+  width: 0px;
+  height: 0px;
+  position: absolute;
+  bottom: -15px;
+  right: -15px;
+  border-top:  12px solid transparent;
+  border-left:  12px solid transparent;
+  border-bottom:  12px solid var(--main-color);
+  border-right:  12px solid var(--main-color);
+  transition: 0.3s;
+}
+
+#what .container1 .row .this-col .col-body:hover::before{
+  top: 15px;
+  left: 15px;
+}
+
+#what .container1 .row .this-col .col-body:hover::after{
+  bottom: 15px;
+  right: 15px;
+}
+
+#what .container1 .row div .col-body i {
+  color: var(--main-color);
+  background-color: #1E2939;
+  display: flex;
+  margin-bottom: 15px;
+  padding: 15px 25px;
+  border-radius: 6px;
+  font-size: 2.5rem;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+}
+
+#what .container1 .row div .col-body:hover i{
+  background-color: var(--main-color);
+  color: black;
+}
+
+#what .container1 .row div .col-body{
+  padding: 10px;
+}
+
+#what .container1 .row div .col-body h2 , #what .container1 .row div .col-body span{
+  font-family: "DaysOne";
+  font-size: 2.5rem;
+  font-weight: 800;
+}
+
+#what .container1 .row div:nth-child(3) .col-body{
+  background-image: url(../images/what-we-do-1.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+#what .container1 .row div:nth-child(6) .col-body{
+  background-image: url(../images/what-we-do-2.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* infinity section */
+
+.infinity{
+  background-color: var(--second-color);
+}
+
+.infinity .container1{
+  width: 100%;
+}
+
+.infinity .container1 .body{
+  width: 100%;
+  height: 200px;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.14), #cbfe1ca3, rgba(0, 0, 0, 0.14));
+  border-radius: 40px;
+  position: relative;
+}
+
+.infinity .container1 .body .main{
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.133);
+  backdrop-filter: blur(10px);
+  border-radius: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.infinity .container1 .body .main .infinity-body{
+  width: 98%;
+}
+
+.infinity .container1 .body .main .infinity-body .father-row{
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.infinity .container1 .body .main .infinity-body .father-row::before{
+    content: "";
+    display: block;
+    height: 100%;
+    width: 60px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: linear-gradient(to right, #1e29395f, #1e293938);
+}
+
+.infinity .container1 .body .main .infinity-body .father-row::after{
+    content: "";
+    display: block;
+    height: 100%;
+    width: 60px;
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: linear-gradient(to right, #1e29395f, #1e293938);
+}
+
+.infinity .container1 .body .main .infinity-body .father-row:first-child .row{
+  animation: moverX 30s linear infinite;
+}
+
+.infinity .container1 .body .main .infinity-body .father-row:last-child .row{
+  animation: moveX 30s linear infinite;
+}
+
+
+@keyframes moverX {
+  from{
+    transform: translateX(-170vw);
+  }
+
+  to{
+    transform: translateX(43vw);
+  }
+}
+
+@keyframes moveX {
+  from{
+    transform: translateX(95vw);
+  }
+
+  to{
+    transform: translateX(-100vw);
+  }
+}
+
+.infinity .container1 .body .main .infinity-body .row img{
+  width: 80px;
+  border-radius: 10px;
+}
+
+
+/* start team section */
+
+#team {
+  background-color: var(--second-color);
+  padding: 120px 0 150px;
+  position: relative;
+}
+
+#team .container1{
+  width: 90%;
+}
+
+#team .container1 .top-team{
+  margin-bottom: 50px;
+}
+
+#team .container1 .top-team div{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+#team .container1 .top-team div h2 {
+  width: fit-content;
+  color: var(--main-color);
+  font-size: 1.7rem;
+  font-weight: bold;
+  letter-spacing: 3px;
+  position: relative;
+}
+
+#team .container1 .top-team div h2::before {
+    content: "";
+    position: absolute;
+    display: block;
+    width: 55px;
+    height: 2px;
+    background: linear-gradient(to right, #c9fe1c14, var(--main-color), var(--main-color), var(--main-color));
+    border-top-left-radius: 50%;
+    border-bottom-left-radius: 50%;
+    top: 50%;
+    left: -85%;
+}
+
+#team .container1 .top-team div h2::after {
+  content: "";
+  position: absolute;
+  display: block;
+  width: 55px;
+  height: 2px;
+  background: linear-gradient(to left, #c9fe1c14, var(--main-color), var(--main-color), var(--main-color));
+  border-top-right-radius: 50%;
+  border-bottom-right-radius: 50%;
+  top: 50%;
+  right: -85%;
+}
+
+#team .container1 .top-team p {
+  font-size: 6rem;
+  color: white;
+  font-weight: bold;
+  text-align: center;
+  font-family: "DaysOne";
+  margin: 0;
+}
+
+#team .container1 .top-team span{
+  display: block;
+  margin-top: 10px;
+  width: 100%;
+  text-align: center;
+  font-family: "Chakra";
+  font-size: 2.5rem;
+  color: gray;
+  font-weight: 800;
+}
+
+#team .container1 .row .team-member{
+  background-image: url(../images/avatar-1.png);
+  background-position: center;
+  background-size: cover;
+  border-radius: 12px;
+  height: 280px;
+  overflow: hidden;
+  position: relative;
+}
+
+#team .container1 .row .member:nth-child(2) .team-member{
+  background-image: url(../images/avatar-2.png);
+}
+
+#team .container1 .row .member:nth-child(3) .team-member{
+  background-image: url(../images/avatar-3.png);
+}
+#team .container1 .row .member:nth-child(4) .team-member{
+  background-image: url(../images/avatar-4.png);
+}
+#team .container1 .row .member:nth-child(5) .team-member{
+  background-image: url(../images/avatar-5.png);
+}
+#team .container1 .row .member:nth-child(6) .team-member{
+  background-image: url(../images/avatar-6.png);
+}
+#team .container1 .row .member:nth-child(7) .team-member{
+  background-image: url(../images/avatar-7.png);
+}
+#team .container1 .row .member:nth-child(8) .team-member{
+  background-image: url(../images/avatar-8.png);
+}
+
+#team .container1 .row .team-member::after{
+  content: "";
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 101%;
+  width: 101%;
+  border-radius: 12px;
+  backdrop-filter: grayscale(100%) brightness(0.8);
+  transition: 0.7s;
+}
+
+#team .container1 .row .team-member:hover::after{
+  top: -101%;
+}
+
+#team .container1 .row .team-member .member-info .left h3{
+  color: white;
+  font-size: 3rem;
+  font-weight: 800;
+  font-family: "DaysOne";
+  text-shadow: 0 0 1px black;
+}
+
+#team .container1 .row .team-member .member-info .left h5{
+  color: var(--main-color);
+  font-size: 1.7rem;
+  text-shadow: 0 0 2px black;
+  font-weight: 800;
+}
+
+#team .container1 .row .team-member .member-info .left span{
+  color: var(--third-color);
+  font-size: 1.4rem;
+  text-shadow: 0 0 1px black;
+  font-weight: 800;
+}
+
+#team .container1 .row .team-member .member-info .right{
+  transform: rotate(90deg);
+}
+
+#team .container1 .row .team-member .member-info .right h4{
+  color: var(--main-color);
+  text-shadow: 0 0 1px black;
+  font-size: 2.4rem;
+  font-weight: 800;
+}
+
+
+/* contact section */
+
+#contact {
+  background-color: #101726;
+  padding: 120px 0 150px;
+  position: relative;
+}
+
+#contact .container1{
+  width: 98%;
+}
+
+#contact .container1 .top-contact{
+  margin-bottom: 50px;
+}
+
+#contact .container1 .top-contact div{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+#contact .container1 .top-contact div h2 {
+  width: fit-content;
+  color: var(--main-color);
+  font-size: 1.7rem;
+  font-weight: bold;
+  letter-spacing: 3px;
+  position: relative;
+}
+
+#contact .container1 .top-contact div h2::before {
+    content: "";
+    position: absolute;
+    display: block;
+    width: 55px;
+    height: 2px;
+    background: linear-gradient(to right, #c9fe1c14, var(--main-color), var(--main-color), var(--main-color));
+    border-top-left-radius: 50%;
+    border-bottom-left-radius: 50%;
+    top: 50%;
+    left: -85%;
+}
+
+#contact .container1 .top-contact div h2::after {
+  content: "";
+  position: absolute;
+  display: block;
+  width: 55px;
+  height: 2px;
+  background: linear-gradient(to left, #c9fe1c14, var(--main-color), var(--main-color), var(--main-color));
+  border-top-right-radius: 50%;
+  border-bottom-right-radius: 50%;
+  top: 50%;
+  right: -85%;
+}
+
+#contact .container1 .top-contact p {
+  font-size: 6rem;
+  color: white;
+  font-weight: bold;
+  text-align: center;
+  font-family: "DaysOne";
+  margin: 0;
+}
+
+#contact .container1 .top-contact span{
+  display: block;
+  margin-top: 10px;
+  width: 100%;
+  text-align: center;
+  font-family: "Chakra";
+  font-size: 2.5rem;
+  color: gray;
+  font-weight: 800;
+}
+
+#contact .container1 .row .left .left-item {
+  background-color: #1E2939;
+  border-radius: 10px;
+  padding: 25px 25px 35px;
+}
+
+#contact .container1 .row .left .left-item .one {
+  padding: 15px 17px;
+  border-radius: 50%;
+  background-color: var(--main-color);
+  font-size: 3rem;
+}
+
+#contact .container1 .row .left .left-item .two h2{
+  font-size: 2.7rem;
+  font-family: "DaysOne";
+}
+
+#contact .container1 .row .left .left-item .two p{
+  font-size: 2rem;
+  color: var(--third-color);
+}
+
+#contact .container1 .row .left .left-last-item{
+  background: linear-gradient(to right , #C9FE21 , #1CE071);
+  border-radius: 10px;
+  padding: 25px 25px 35px;
+}
+
+#contact .container1 .row .left .left-last-item h2{
+  font-size: 3rem;
+  font-weight: 800;
+  font-family: "DaysOne";
+  margin-bottom: 15px;
+}
+
+#contact .container1 .row .left .left-last-item p{
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+#contact .container1 .row .left .left-last-item ul{
+  list-style: none;
+}
+
+#contact .container1 .row .left .left-last-item ul li a {
+  text-decoration: none;
+  color: var(--main-color);
+  padding: 12px;
+  border-radius: 50%;
+  background-color: black;
+  font-size: 2.5rem;
+  transition: 0.1s;
+}
+
+#contact .container1 .row .left .left-last-item ul li a:hover{
+  background-color: #263B20 ;
+}
+
+#contact .container1 .row .right .right-body {
+  background-color: #1E2939;
+  padding: 30px 25px;
+  border-radius: 10px;
+}
+
+#contact .container1 .row .right .right-body h2{
+  font-size: 3rem;
+  color: white;
+  font-weight: 800;
+  font-family: "DaysOne";
+}
+
+#contact .container1 .row .right .right-body form label{
+  color: #C7CAD2;
+  margin-bottom: 5px;
+  font-size: 1.7rem;
+  font-weight: 800;
+}
+
+#contact .container1 .row .right .right-body form input , #contact .container1 .row .right .right-body form select , #contact .container1 .row .right .right-body form textarea{
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 1.9rem;
+  font-weight: 800;
+  border: 2px solid transparent;
+  background-color: #364153;
+  color: #C7CAD2;
+}
+
+#contact .container1 .row .right .right-body form input:focus , #contact .container1 .row .right .right-body form select:focus , #contact .container1 .row .right .right-body form textarea:focus{
+  outline: 2px solid var(--main-color);
+}
+
+#contact .container1 .row .right .right-body form select option{
+  font-size: 2.5rem;
+}
+
+#contact .container1 .row .right .right-body form textarea{
+  resize: none;
+  height: 125px;
+}
+
+#contact .container1 .row .right .right-body form .check input{
+  width: 20px;
+  height: 20px;
+}
+
+#contact .container1 .row .right .right-body form .check input:checked{
+  outline: 3px solid var(--main-color);
+}
+
+#contact .container1 .row .right .right-body form .check label{
+  font-weight: 400;
+  margin-top: 5px;
+}
+
+#contact .container1 .row .right .right-body form div button{
+  width: 100%;
+  padding: 15px ;
+  border-radius: 10px;
+  font-size: 2rem;
+  font-weight: 800;
+  background-color: var(--main-color);
+  border: none;
+  position: relative;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+#contact .container1 .row .right .right-body form div button:hover{
+  background-color: #a7cf1a;;
+}
+
+#contact .container1 .row .right .right-body form div button::after {
+  content: "";
+  position: absolute;
+  display: block;
+  width: 25%;
+  height: 100%;
+  background: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0.151),
+    rgba(255, 255, 255, 0.315),
+    rgba(255, 255, 255, 0.151)
+  );
+  top: 0;
+  left: -25%;
+  transition: 0.4s;
+}
+
+#contact .container1 .row .right .right-body form div button:hover::after{
+  left: 100%;
+}
+
+#contact .container1 .row .right .right-body form .last-form{
+  margin-top: 10px;
+  border-top: 1px solid #838a9643;
+  padding: 25px 0 0;
+}
+
+#contact .container1 .row .right .right-body form .last-form div span{
+  color: var(--main-color);
+  font-size: 3rem;
+  font-weight: 800;
+}
+
+#contact .container1 .row .right .right-body form .last-form div p {
+  font-size: 2rem;
+  color: var(--third-color);
+}
+
+
+
+/* footer section */
+footer .container1{
+  width: 95%;
+}
+
+footer .container1 .row .body-foot .one .head i{
+  font-size: 2.5rem;
+  color: var(--main-color);
+}
+
+footer .container1 .row .body-foot .one .head h2{
+  font-size: 2.5rem;
+  color: var(--main-color);
+  font-weight: 800;
+}
+
+footer .container1 .row .body-foot .one div p{
+  font-size: 1.9rem;
+  font-weight: 800;
+  color: var(--third-color);
+}
+
+footer .container1 .row .body-foot .one ul {
+  list-style: none;
+  padding: 0;
+}
+
+footer .container1 .row .body-foot .one ul li a{
+  color: var(--third-color);
+  font-size: 2.5rem;
+  transition: 0.3s;
+}
+
+footer .container1 .row .body-foot .one ul li a:hover{
+  color: var(--main-color);
+}
+
+footer .container1 .row .body-foot .two h2{
+  font-size: 2.5rem;
+  color: white;
+  font-weight: 800;
+  font-family: "DaysOne";
+  margin-bottom: 21px;
+}
+
+footer .container1 .row .body-foot .two ul{
+  list-style: none;
+  padding: 0;
+}
+
+footer .container1 .row .body-foot .two ul li a{
+  text-decoration: none;
+  color: var(--third-color);
+  font-size: 2rem;
+  transition: 0.3s;
+}
+
+footer .container1 .row .body-foot .two ul li a:hover{
+  color: var(--main-color);
+}
+
+footer .container1 .row:last-child{
+  border-top: 1px solid #838a9643;
+}
+
+footer .container1 .row:last-child div p{
+  font-size: 2rem;
+  color: var(--third-color);
+  text-align: center;
+}
+
+footer .container1 .row:last-child div ul{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  list-style: none;
+}
+
+footer .container1 .row:last-child div ul li a{
+  color: var(--third-color);
+  text-decoration: none;
+  font-size: 2rem;
+  transition: 0.3s;
+}
+
+footer .container1 .row:last-child div ul li a:hover{
+  color: var(--main-color);
+}
+
+
+/* media query */
+
+@media screen and (min-width: 319px) {
+  html {
+    font-size: 7px;
+  }
+
+  .container1 {
+    width: 85%;
+  }
+
+  nav .logo{
+    font-size: 2.5rem;
+  }
+
+  #hero .container1 .main-hero .row .left h1 {
+    text-align: center;
+    font-size: 4.5rem;
+  }
+
+  #hero .container1 .main-hero .row .left h1 span {
+    font-size: 4.5rem;
+  }
+
+  #hero .container1 .main-hero .row .left p {
+    text-align: center;
+    font-size: 1.6rem;
+  }
+
+  #hero .container1 .main-hero .row .left .hero-btn button {
+    font-size: 1.7rem;
+    margin-bottom: 5px;
+  }
+
+  #hero .container1 .main-hero .row .right {
+    width: 100%;
+    margin-top: 40px;
+  }
+
+  #hero .container1 .main-hero .row .right .hero-img img {
+    height: 225px;
+  }
+
+  #hero .container1 .main-hero .row .right .hero-info .hero-Linfo i {
+    font-size: 2rem;
+  }
+
+  #hero .container1 .main-hero .row .right .hero-info .hero-Rinfo span {
+    font-size: 1.3rem;
+  }
+
+  #hero .container1 .main-hero .row .right .hero-info .hero-Rinfo h4 {
+    font-size: 2rem;
+  }
+
+  #our .container1 .top-our h2::after {
+    right: calc(33% - 60px);
+    width: 50px;
+  }
+
+  #our .container1 .top-our h2::before {
+    left: calc(32% - 60px);
+    width: 50px;
+  }
+
+  #our .container1 .top-our p {
+    font-size: 3.7rem;
+  }
+
+  #our .bottom-our .col-4 {
+    width: 100%;
+    height: 250px;
+  }
+
+  #our .bottom-our .carousel .left-button {
+    left: 28%;
+  }
+
+  #our .bottom-our .carousel .view {
+    padding: 15px 35px;
+    font-size: 1.8rem;
+    width: 100%;
+    top: 142%;
+    left: 0%;
+  }
+
+  #our .bottom-our .carousel .right-button {
+    left: 50%;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  html {
+    font-size: 10px;
+  }
+
+  .container1 {
+    display: block;
+    width: 70%;
+  }
+
+  nav .header-body {
+    padding: 10px;
+  }
+
+  nav .collapse {
+    padding: 15px 10px 21px;
+  }
+
+  nav .navbar-nav li a {
+    font-size: 1.5rem;
+  }
+
+  nav .collapse .last-nav p {
+    font-size: 1.5rem;
+  }
+
+  nav .collapse .last-nav button {
+    padding: 10px;
+    font-size: 1.5rem;
+  }
+
+  #hero .container1 .main-hero .row .left h1 {
+    font-size: 4.6rem;
+  }
+
+  #hero .container1 .main-hero .row .left h1 span {
+    font-size: 4.6rem;
+  }
+
+  #hero .container1 .main-hero .row .left p {
+    font-size: 1.4rem;
+  }
+
+  #hero .container1 .main-hero .row .left .hero-btn button {
+    font-size: 1.5rem;
+  }
+
+  #hero .container1 .main-hero .row .right {
+    width: 100%;
+  }
+
+  #hero .container1 .main-hero .row .right .hero-img {
+    width: 100%;
+  }
+
+  #hero .container1 .main-hero .row .right .hero-img img {
+    height: 350px;
+  }
+
+  #our .container1 {
+    width: 95%;
+  }
+
+  #our .bottom-our .col-4 {
+    width: 50%;
+  }
+  #our .bottom-our .carousel .right-button {
+    left: 38%;
+  }
+  #our .bottom-our .carousel .view {
+    width: auto;
+    top: 114%;
+    left: 49%;
+    font-size: 1.5rem;
+  }
+
+  #our .container1 .top-our h2::before {
+    left: calc(38% - 60px);
+    width: 65px;
+  }
+
+  #our .container1 .top-our h2::after {
+    right: calc(38% - 60px);
+    width: 65px;
+  }
+
+  #our .container1 .top-our p{
+    font-size: 4.2rem;
+  }
+
+  #what .container1 .top-what h2{
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+  }
+
+  #what .container1 .top-what h2::before{
+    width: 55px;
+    left: 31%;
+  }
+
+  #what .container1 .top-what h2::after{
+    width: 55px;
+    right: 31%;
+  }
+
+  #what .container1 .top-what p{
+  font-size: 3.5rem;
+  }
+
+  #what .container1 .top-what p:last-child{
+    font-size: 3.5rem;
+  }
+
+    #what .container1 .top-what p:last-child span{
+  font-size: 3.5rem;
+  }
+
+  #team .container1 .top-team div h2{
+    font-size: 1.5rem;
+  }
+
+  #team .container1 .top-team p{
+    font-size: 4.5rem;
+  }
+
+  #team .container1 .top-team span{
+    font-size: 1.9rem;
+  }
+
+  #team .container1 .row .team-member .member-info .left h3{
+    font-size: 2rem;
+  }
+
+  #team .container1 .row .team-member .member-info .left h5{
+    font-size: 1.2rem;
+  }
+
+  #team .container1 .row .team-member .member-info .left span{
+    font-size: 1rem;
+  }
+
+  #team .container1 .row .team-member .member-info .right h4{
+    font-size: 1.5rem;
+  }
+
+  footer .container1 .row:last-child div p {
+    font-size: 1.5rem;
+    text-align: start;
+  }
+
+  footer .container1 .row:last-child div ul{
+    justify-content: flex-end;
+  }
+
+  footer .container1 .row:last-child div ul li a{
+  font-size: 1.5rem;
+}
+
+}
+
+@media screen and (min-width: 992px) {
+  html {
+    font-size: 12px;
+  }
+
+  nav .container-fluid {
+    padding: 15px 10px;
+  }
+
+  nav .collapse .last-nav p span {
+    display: none;
+  }
+
+  nav .header-body {
+    border-bottom: 0;
+    width: fit-content;
+    padding: 0 0 0 10px;
+  }
+
+  nav .collapse {
+    padding: 0;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  nav .collapse .last-nav {
+    padding: 0;
+    align-items: center;
+  }
+
+  nav .collapse .last-nav button {
+    padding: 8px 20px;
+    font-size: 1.3rem;
+  }
+
+  nav .collapse .last-nav p {
+    margin: 0;
+  }
+
+  nav .navbar-nav {
+    border-bottom: 0;
+    padding: 0;
+  }
+
+  nav .navbar-nav li a {
+    font-size: 1.3rem;
+  }
+
+  #hero .container1 {
+    width: 95%;
+  }
+
+  #hero .container1 .main-hero .row .left h1 {
+    font-size: 5rem;
+  }
+
+  #hero .container1 .main-hero .row .left p {
+    font-size: 1.2rem;
+    word-spacing: 0;
+  }
+
+  #hero .container1 .main-hero .row .left .hero-btn button {
+    font-size: 1.3rem;
+  }
+
+  #hero .container1 .main-hero .row .right {
+    margin: 0;
+  }
+
+  #hero .container1 .main-hero .row .right {
+    width: 50%;
+    margin: 0;
+  }
+
+  #hero .container1 .main-hero .row .right .hero-img {
+    width: 100%;
+  }
+
+  #our .container1 {
+    width:95%;
+  }
+
+  #our .bottom-our .col-4 {
+    width: 33%;
+  }
+
+  #our .container1 .top-our h2::before {
+    left: calc(40% - 60px);
+    width: 70px;
+  }
+
+  #our .container1 .top-our h2::after {
+    right: calc(40% - 60px);
+    width: 70px;
+  }
+
+  #our .container1 .top-our p{
+    font-size: 4.5rem;
+  }
+
+  #what .container1 {
+    width: 95%;
+  }
+
+  #what .container1 .row div .col-body{
+    height: 225px;
+  }
+
+  #what .container1 .row div .col-body i{
+    font-size: 1.7rem ;
+    padding: 12px 25px;
+  }
+
+  #what .container1 .top-what p{
+    font-size: 4rem;
+  }
+
+  #what .container1 .top-what p:last-child{
+    font-size: 4.3rem;
+  }
+
+  #what .container1 .top-what p:last-child span{
+    font-size: 4.3rem;
+  }
+
+  #what .container1 .row div .col-body h2, #what .container1 .row div .col-body span{
+    font-size: 1.5rem;
+  }
+
+  #what .container1 .top-what h2::before{
+    width: 60px;
+    left: 33%;
+  }
+
+  #what .container1 .top-what h2::after{
+    width: 60px;
+    right: 33%;
+  }
+
+  .infinity .container1 .body{
+    height: 300px;
+    border-radius:160px ;
+  }
+
+  .infinity .container1 .body .main{
+    border-radius:170px ;
+  }
+
+  .infinity .container1 .body .main .infinity-body .row img{
+    width: 100px;
+    border-radius: 15px;
+  }
+
+  #team .container1{
+    width: 95%;
+  }
+
+  #contact .container1 .top-contact div h2{
+    font-size: 1.4rem;
+  }
+
+  #contact .container1 .top-contact div h2::before{
+    width: 70px;
+    left: -80%;
+  }
+
+  #contact .container1 .top-contact div h2::after{
+    width: 70px;
+    right: -80%;
+  }
+
+  #contact .container1 .top-contact p{
+    font-size: 4rem;
+  }
+
+  #contact .container1 .top-contact span{
+    font-size: 1.7rem;
+  }
+
+  #contact .container1 .row .left .left-item .one{
+    font-size: 2rem;
+    padding: 15px 17px;
+  }
+
+  #contact .container1 .row .left .left-item .two h2{
+    font-size: 2rem;
+  }
+
+  #contact .container1 .row .left .left-item .two p{
+    font-size: 1.3rem;
+  }
+
+  #contact .container1 .row .left .left-last-item h2{
+    font-size: 2.3rem;
+  }
+
+  #contact .container1 .row .left .left-last-item p{
+    font-size: 1.4rem;
+  }
+
+  #contact .container1 .row .left .left-last-item ul li a{
+    font-size: 1.7rem;
+  }
+
+  #contact .container1 .row .right .right-body h2{
+    font-size: 2rem;
+  }
+
+  #contact .container1 .row .right .right-body form label{
+    font-size: 1.3rem;
+  }
+
+  #contact .container1 .row .right .right-body form input, #contact .container1 .row .right .right-body form select, #contact .container1 .row .right .right-body form textarea{
+    font-size: 1.5rem;
+  }
+
+  #contact .container1 .row .right .right-body form div button{
+    font-size: 1.5rem;
+  }
+
+  #contact .container1 .row .right .right-body form .last-form div span{
+    font-size: 2.5rem;
+  }
+
+  #contact .container1 .row .right .right-body form .last-form div p{
+    font-size: 1.5rem ;
+  }
+
+  #contact .container1 .row .right .right-body form select option{
+    font-size: 1.3rem;
+  }
+
+  #contact .container1 .row .right .right-body form .user-name div{
+    width: 46%;
+  }
+
+  footer .container1 {
+    width: 88%;
+  }
+
+  footer .container1 .row .body-foot .one .head i{
+    font-size: 1.5rem;
+  }
+
+  footer .container1 .row .body-foot .one .head h2{
+    font-size: 1.5rem;
+    margin: 5px 0;
+  }
+
+  footer .container1 .row .body-foot .one div p{
+    font-size: 1.3rem;
+  }
+
+  footer .container1 .row .body-foot .one ul li a{
+    font-size: 1.5rem;
+  }
+
+  footer .container1 .row .body-foot .two h2{
+    font-size: 1.5rem;
+  }
+  footer .container1 .row .body-foot .two ul li a{
+    font-size: 1.3rem;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  html {
+    font-size: 12px;
+  }
+
+  .container1 {
+    width: 95%;
+  }
+
+  #hero .container1 .main-hero .row .left h1 {
+    font-size: 4.5rem;
+  }
+
+  nav .container-fluid {
+    padding: 15px 20px;
+  }
+
+  #our .container1 .top-our h2::before {
+    left: calc(43% - 60px);
+  }
+
+  #our .container1 .top-our h2::after {
+    right: calc(43% - 60px);
+  }
+
+  #our .container1 .top-our p{
+    font-size: 5rem;
+  }
+
+  #our .bottom-our .carousel .left-button{
+    left: 34%;
+  }
+
+  #our .bottom-our .carousel .right-button{
+    left: 40%;
+  }
+
+  #what .container1 .top-what p{
+    font-size: 4.5rem;
+  }
+
+  #what .container1 .top-what p:last-child{
+    font-size: 4.5rem;
+  }
+
+  #what .container1 .top-what p:last-child span{
+    font-size: 4.5rem;
+  }
+
+  #what .container1 .row div .col-body h2, #what .container1 .row div .col-body span{
+    font-size: 1.8rem;
+  }
+
+  #what .container1 .top-what h2::before{
+    width: 60px;
+    left: 38%;
+  }
+
+  #what .container1 .top-what h2::after{
+    width: 60px;
+    right: 38%;
+  }
+
+  #what::after{
+    width: 40%;
+    left: 30%;
+  }
+
+  .infinity .container1 .body{
+    height: 350px;
+    border-radius:160px ;
+  }
+
+  .infinity .container1 .body .main{
+    border-radius:170px ;
+  }
+
+  .infinity .container1 .body .main .infinity-body .row img{
+    width: 120px;
+    border-radius: 15px;
+  }
+
+  #team .container1{
+    width: 85%;
+  }
+
+  #team .container1 .row .team-member{
+    height: 320px;
+  }
+
+  #contact .container1{
+    width: 90%;
+  }
+}
+
+@media screen and (min-width: 2000px) {
+  html {
+    font-size: 16pxs;
+  }
+  .container1 {
+    width: 60%;
+  }
+
+  #hero .container1 .main-hero .row .right .hero-img img {
+    height: 420px;
+  }
+
+  nav .container-fluid {
+    padding: 15px 500px;
+  }
+
+  #our .container1{
+    width: 62%;
+  }
+
+  #what .container1{
+    width: 62%;
+  }
+
+  #what .container1 .top-what h2::before{
+    width: 60px;
+    left: 40%;
+  }
+
+  #what .container1 .top-what h2::after{
+    width: 60px;
+    right: 40%;
+  }
+
+  #what .container1 .row div .col-body{
+    height: 400px;
+  }
+
+  #team .container1{
+    width: 50%;
+  }
+
+  #team .container1 .row .team-member{
+    height: 350px;
+  }
+
+  #contact .container1{
+    width: 50%;
+  }
+
+  footer .container1 {
+    width: 50%;
+  }
+}
